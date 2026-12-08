@@ -1,0 +1,27 @@
+﻿Need,Customer need,"Importance (1-5, descriptive)",ER01,ER02,ER03,ER04,ER05,ER06,ER07,ER08,ER09,ER10,ER11,ER12,ER13,ER14,ER15,ER16,ER17,ER18,ER19,ER20,ER21,ER22,ER23,ER24,ER25,ER26,ER27,ER28,ER29,ER30,ER31,ER32,ER33
+CN01,Repeats the selected landing area when settings are unchanged.,3.8,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,3,0,0,0,0,0,3,9,0,0
+CN02,Allows easy left-right landing adjustment.,4.0,0,9,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0
+CN03,Allows easy near-far landing adjustment.,3.9,0,0,9,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0
+CN04,Allows ball height appropriate to the intended drill.,3.6,0,0,3,9,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0
+CN05,Allows launch-speed adjustment for the intended practice.,4.0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,3,0,0
+CN06,Allows adjustment of the interval between deliveries.,3.7,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,1,0,0,0,0
+CN07,Provides varied landing positions when the user wants them.,3.9,0,3,3,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0
+CN08,Provides the spin variation needed for selected drills.,3.7,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0
+CN09,Allows the player to start delivery independently only when ready.,3.4,0,0,0,0,0,0,0,0,9,3,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CN10,Allows pause and resume from the playing position.,3.9,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,9,0,0,0,0
+CN11,Supports a useful practice batch before refilling.,3.7,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,0
+CN12,Requires little time and effort to recover scattered balls.,3.8,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CN13,Allows correct initial placement with little trial and error.,3.7,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,3,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CN14,Is easy to carry to and from practice.,3.9,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0
+CN15,Remains functional over repeated use.,4.2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,3,9,0
+CN16,Has an acceptable purchase cost.,3.9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CN17,Maintains selected aim during ordinary handling and refilling.,4.0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CN19,Communicates loading and useful placement clearly.,4.0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,9,3,0,0,0,0,0,0,0,0,0,0,0,0,0
+CN20,Basic operating controls can be learned with little time or effort.,4.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0
+CN21,Keeps operating sound acceptable for focused practice.,4.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,3,0,0,0,0,0,0,0,0
+CN22,Requires little routine cleaning and maintenance effort.,4.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,1,9
+CN23,Allows faults to be resolved at an acceptable cost.,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,3
+CN25,"Provides an enjoyable, encouraging beginner experience.",4.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,3,0,0,3,9,0,0,0,0,0,0,0,0
+CN26,Makes practice progress assessable over a useful set.,3.0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,1,0,9,0,0,0,0,0,0,0
+CN27,Fits the user's available storage space.,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0
+CN28,Supports safe use around the ball outlet and playing area.,3.0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,3,0,0,0,0

@@ -1,0 +1,17 @@
+WEBVTT
+
+00:00.000 --> 00:09.000
+A player practices across the table from the redesigned launcher.
+The inset shows the gesture-recognition view.
+
+00:09.000 --> 00:24.000
+Gesture input selects aiming presets while the player
+remains at the playing position.
+
+00:24.000 --> 00:38.000
+The computer sends control commands to the Arduino.
+The base changes the launcher's direction.
+
+00:38.000 --> 00:51.590
+Random mode selects among the same three aiming presets.
+Ball-release timing and steering are not synchronized.
