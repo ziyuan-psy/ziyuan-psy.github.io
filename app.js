@@ -14,7 +14,9 @@ function renderSurvey(){
  $('#survey-chart').innerHTML='<div class="chart-axis"><span>0 people</span><span>15</span><span>30 people</span></div>'+shown.map(n=>bar(n.label,n[surveyMode],30,`${n[surveyMode]}/30 · ${Math.round(n[surveyMode]/30*100)}%`,['CN09','CN10'].includes(n.id))).join('');
  $('#survey-title').textContent=surveyMode==='high'?'What people rated highly':'What made the top-three shortlist';
  $('#survey-subtitle').textContent=surveyMode==='high'?'Rated “very” or “extremely” important · n = 30 per need':'Selected as one of up to three priorities · n = 30';
- $('#survey-note').textContent=surveyMode==='high'?'Bar length = respondents out of 30. Orange highlights ready/start and pause/resume when shown. Importance is not a failure rate. Source: survey Q4/Q6.':'Each bar counts respondents selecting that need; selections overlap. 89 total selections, including 1 “Other: purchase price” not charted. Orange highlights ready/start and pause/resume. Source: Q7.';
+ $('#survey-note').textContent=surveyMode==='high'
+   ? 'Survey Q4/Q6 · Importance ratings from 30 respondents.'
+   : 'Survey Q7 · Up to three choices each. One “Other” response concerned price.';
  $('#survey-expand').textContent=surveyExpanded?'Show the leading 7 needs':'Show all 16 needs';
  $('#survey-expand').setAttribute('aria-expanded',String(surveyExpanded));
 }
