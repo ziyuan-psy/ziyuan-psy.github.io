@@ -2,6 +2,7 @@
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const initialFragment = location.hash;
 let DATA;
 const decimal = (n,d=1) => Number(n).toFixed(d);
 const pressed = (selector, active) => $$(selector).forEach(b=>{const is=b===active;b.classList.toggle('active',is);b.setAttribute('aria-pressed',String(is));});
@@ -32,6 +33,67 @@ function renderSelection(mode='weighted'){
  const totals=pugh?s.scores.map((_,c)=>s.ratings.reduce((sum,row)=>sum+Math.sign(row[c]-3),0)):s.scores;
  $('#selection-matrix').innerHTML=`<caption>${pugh?'Pugh chart · Datum = original iPONG Play':'Weighted decision matrix · Ratings relative to original'}</caption><thead><tr><th scope="col">Criterion / need trace</th>${pugh?'<th scope="col">Datum</th>':'<th scope="col">Weight</th>'}${s.concepts.map((c,i)=>`<th scope="col">C${i+1}<br>${esc(c)}</th>`).join('')}</tr></thead><tbody>${s.criteria.map((c,i)=>`<tr><th scope="row">${esc(c)}<br><small>${esc(s.trace[i])}</small></th><td>${pugh?'0':s.weights[i]+'%'}</td>${s.ratings[i].map(v=>`<td>${pugh?(v>3?'+':v<3?'−':'0'):v}</td>`).join('')}</tr>`).join('')}</tbody><tfoot><tr><th scope="row">${pugh?'Net (+ minus −)':'Weighted score / 5'}</th><td>${pugh?'0':'100%'}</td>${totals.map(t=>`<td>${pugh?(t>0?'+':'')+t:decimal(t,2)}</td>`).join('')}</tr></tfoot>`;
 }
+
+function initSectionIndex() {
+ const index = $('.section-index');
+ if (!index) return;
+
+ const summary = index.querySelector('summary');
+ const currentLabel = index.querySelector('.section-index-current');
+ const entries = [...index.querySelectorAll('a')].map(link => ({
+   link,
+   section: document.getElementById(link.hash.slice(1))
+ }));
+ const desktop = matchMedia('(min-width: 70rem)');
+ let activeLink;
+ let pendingFrame;
+
+ function updateCurrentSection() {
+   pendingFrame = undefined;
+   const start = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) + 12;
+   let current = entries[0];
+   for (const entry of entries) {
+     if (entry.section.getBoundingClientRect().top > start) break;
+     current = entry;
+   }
+   if (activeLink === current.link) return;
+   activeLink?.removeAttribute('aria-current');
+   activeLink = current.link;
+   activeLink.setAttribute('aria-current', 'location');
+   currentLabel.textContent = activeLink.textContent;
+ }
+
+ function scheduleUpdate() {
+   if (pendingFrame === undefined) pendingFrame = requestAnimationFrame(updateCurrentSection);
+ }
+
+ function syncLayout() {
+   index.open = desktop.matches;
+   scheduleUpdate();
+ }
+
+ index.addEventListener('click', event => {
+   const link = event.target.closest('a');
+   if (desktop.matches || !link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+   index.open = false;
+   // Move keyboard focus into the destination after the menu closes.
+   const destination = document.getElementById(link.hash.slice(1));
+   destination.tabIndex = -1;
+   destination.focus({preventScroll: true});
+ });
+ index.addEventListener('keydown', event => {
+   if (event.key !== 'Escape' || desktop.matches || !index.open) return;
+   index.open = false;
+   summary.focus();
+ });
+ desktop.addEventListener('change', syncLayout);
+ window.addEventListener('scroll', scheduleUpdate, {passive: true});
+ window.addEventListener('resize', scheduleUpdate);
+ window.addEventListener('hashchange', scheduleUpdate);
+ window.addEventListener('load', scheduleUpdate, {once: true});
+ syncLayout();
+}
+
 function initStory(){
  renderSurvey();
  $$('[data-survey]').forEach(b=>b.addEventListener('click',()=>{surveyMode=b.dataset.survey;pressed('[data-survey]',b);renderSurvey();}));
@@ -43,6 +105,10 @@ function initStory(){
  // Native hash navigation also opens a targeted disclosure.
  const reveal=()=>{const target=document.getElementById(location.hash.slice(1));if(target?.tagName==='DETAILS')target.open=true;};
  window.addEventListener('hashchange',reveal);reveal();
+ // Initial fragment navigation can run before the charts expand the page.
+ if (initialFragment && location.hash === initialFragment) {
+   document.getElementById(initialFragment.slice(1))?.scrollIntoView({behavior: 'instant'});
+ }
 }
 
 function targetText(r){
@@ -98,6 +164,7 @@ function initHoq(){
  $('#er-search').addEventListener('input',e=>renderRequirements(e.target.value));
  $('#hoq-loading').hidden=true;
 }
+initSectionIndex();
 fetch('assets/data.json').then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json();}).then(data=>{DATA=data;if($('#survey-chart'))initStory();if($('#relationship-table'))initHoq();}).catch(()=>{
  const box=document.createElement('p');box.className='load-error';box.textContent='The interactive data could not load. Please reload this page or download the relationship CSV.';$('#main').prepend(box);
 });

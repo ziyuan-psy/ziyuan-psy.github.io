@@ -6,12 +6,61 @@
 <meta name="theme-color" content="#122321"><meta property="og:title" content="iPONG Play, redesigned | Ziyuan Guo"><meta property="og:image" content="https://ziyuan-psy.github.io/assets/setup.webp">
 <title>iPONG Play, redesigned | Ziyuan Guo</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
 </head>
-<body>
+<body class="portfolio-page">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><a class="wordmark" href="#top" aria-label="Ziyuan Guo, top">ZG<span>ZIYUAN GUO</span></a><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#system">System</a><a href="#concepts">Concepts</a><a href="#prototype">Prototype</a><a href="#next">What's next</a></nav><span class="header-meta">DESIGN / BUILD / LEARN</span></header>
+<header class="site-header case-header">
+  <div class="wrap project-header">
+    <a class="project-brand" href="#top">Ziyuan Guo</a>
+    <a class="header-link" href="hoq.html">Full House of Quality</a>
+  </div>
+</header>
 <main id="main">
-<section class="hero wrap" id="top"><div class="hero-copy"><p class="eyebrow">iPONG PLAY · PRODUCT REDESIGN · FALL 2026</p><h1>Practice at<br><em>your pace.</em></h1><p class="hero-intro">Giving solo table tennis players control of the next ball—with gesture input and a rotating base.</p><div class="hero-actions"><a class="button primary" href="#demo">Watch the prototype <span class="play-icon" aria-hidden="true">▶</span></a><a class="text-link" href="#research">Explore the process</a></div><div class="project-meta"><div><span>DESIGNER</span>Ziyuan Guo</div><div><span>COURSE</span>Product Design, Development<br>and Prototyping</div><div><span>CONTEXT</span>UT Austin<br>Semester project</div></div></div><figure class="hero-figure"><img src="assets/setup.webp" width="1073" height="1006" alt="iPONG launcher on a fabricated rotating base beside a laptop running gesture recognition" fetchpriority="high"><figcaption><span>THE WORKS-LIKE BUILD</span><span>Original launcher. New control.</span></figcaption></figure></section>
-<section class="mission wrap" aria-labelledby="mission-heading"><div><p class="eyebrow">THE MISSION</p><h2 id="mission-heading">Make independent practice<br>easier to start—and keep going.</h2></div><div><p>Improve an affordable entry-level robot for beginner and recreational players. Preserve the original launching mechanism while exploring more useful, repeatable aiming and fewer interruptions.</p><div class="scope-line"><span>Built</span>Ready/start · Pause/resume · Lateral aim</div><div class="scope-line muted"><span>Deferred</span>Ball retrieval · Speed and depth control</div></div></section>
+<section class="hero wrap" id="top" aria-labelledby="project-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Product redesign <span aria-hidden="true">/</span> Fall 2026</p>
+    <h1 id="project-title">iPONG Play</h1>
+    <p class="hero-subtitle">Gesture control for solo table tennis</p>
+    <p class="hero-intro">A rotating base and a camera let players start, pause, and aim the ball launcher from across the table.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#demo"><span class="play-icon" aria-hidden="true">▶</span> Watch the prototype</a>
+      <a class="text-link" href="#research">Explore the design process</a>
+    </div>
+    <dl class="project-meta">
+      <div><dt>Course</dt><dd>Product Design, Development and Prototyping</dd></div>
+      <div><dt>Context</dt><dd>UT Austin semester project</dd></div>
+    </dl>
+  </div>
+  <figure class="hero-figure">
+    <img src="assets/setup.webp" width="1073" height="1006" alt="iPONG launcher on a fabricated rotating base beside a laptop running gesture recognition" fetchpriority="high">
+    <figcaption>Working prototype with the original iPONG launcher</figcaption>
+  </figure>
+</section>
+
+<div class="project-layout wrap">
+  <aside class="project-sidebar">
+    <details class="section-index" open>
+      <summary>On this page <span class="section-index-current" aria-hidden="true">Project brief</span></summary>
+      <nav aria-label="On this page">
+        <p class="section-index-title" aria-hidden="true">On this page</p>
+        <ul>
+          <li><a href="#mission" aria-current="location">Project brief</a></li>
+          <li><a href="#research">Customer research</a></li>
+          <li><a href="#system">System models</a></li>
+          <li><a href="#engineering">House of Quality</a></li>
+          <li><a href="#concepts">Concept selection</a></li>
+          <li><a href="#prototype">Prototyping</a></li>
+          <li><a href="#demo">Demo video</a></li>
+          <li><a href="#feedback">User feedback</a></li>
+          <li><a href="#next">Beta CAD &amp; next steps</a></li>
+        </ul>
+      </nav>
+    </details>
+  </aside>
+  <div class="project-content">
+<section class="mission wrap" id="mission" aria-labelledby="mission-heading" tabindex="-1">
+  <div><p class="eyebrow">Project brief</p><h2 id="mission-heading">Make solo practice easier to start and keep going.</h2></div>
+  <div><p>Help beginner and recreational players practice independently with an affordable launcher. Keep the original mechanism and reduce interruptions caused by reaching the switch or repositioning the machine.</p><div class="scope-line"><span>Built</span> Ready/start, pause/resume, lateral aim</div><div class="scope-line muted"><span>Deferred</span> Ball retrieval, speed and depth control</div></div>
+</section>
 
 <section class="section wrap" id="research"><div class="section-heading"><div><p class="eyebrow">CUSTOMER NEEDFINDING</p><h2>The interruption<br>is part of the problem.</h2></div><p>Five physical sessions revealed the context behind the numbers. A survey helped prioritize outcomes; it did not measure satisfaction with the original robot.</p></div>
 <div class="evidence-strip"><div><strong>5</strong><span>hands-on sessions<br>interviews + observations</span></div><div><strong>30</strong><span>complete survey responses<br>all passed the attention check</span></div><div><strong>28</strong><span>traceable customer needs<br>from CNA, VoC and survey</span></div></div>
@@ -33,12 +82,42 @@
 
 <section class="section wrap" id="prototype"><div class="section-heading"><div><p class="eyebrow">PROTOTYPING</p><h2>From separate tests<br>to a working system.</h2></div><p>Parametric CAD, 3D printing, laser cutting, embedded control and computer vision came together around start, pause and aim.</p></div><div class="build-gallery"><figure><img src="assets/early-base.webp" alt="Preliminary laser-cut plate with printed bearing supports" loading="lazy"><figcaption><span class="micro-label">PRELIMINARY · FABRICATE</span><h3>Print the interfaces.<br>Laser-cut the structure.</h3><p>Small bearing holders and replaceable plates made dimensional revisions easier.</p></figcaption></figure><figure><img src="assets/electronics.webp" alt="Arduino, relay and servo connected to the fabricated platform" loading="lazy"><figcaption><span class="micro-label">PRELIMINARY · VERIFY</span><h3>Test rotation and<br>switching separately.</h3><p>Servo positioning and relay start/stop worked before integrating vision input.</p></figcaption></figure><figure><img src="assets/setup.webp" alt="Integrated iPONG prototype with laptop-based gesture recognition" loading="lazy"><figcaption><span class="micro-label">FINAL WORKS-LIKE · INTEGRATE</span><h3>Control delivery from<br>the playing position.</h3><p>Start/stop and left, center or right presets, including random selection.</p></figcaption></figure></div>
 <div class="demo-block" id="demo"><div class="demo-heading"><div><p class="eyebrow">SEE IT WORK</p><h3>Gesture. Aim. Practice.</h3></div><span class="tag">Recorded demonstration · 52 sec</span></div><video controls playsinline preload="none" poster="assets/demo-poster.webp" aria-label="Recorded iPONG gesture-control and rotating-base demonstration"><source src="assets/demo.mp4" type="video/mp4"><track kind="captions" src="assets/demo.vtt" srclang="en" label="English descriptions" default>Your browser does not support embedded video. <a href="assets/demo.mp4">Open the demonstration.</a></video><div class="gesture-key"><span><b aria-hidden="true">👍</b>Start / resume</span><span><b aria-hidden="true">✋</b>Pause</span><span><b aria-hidden="true">✌</b>Left</span><span><b aria-hidden="true">✊</b>Center</span><span><b aria-hidden="true">☝</b>Right</span><span><b aria-hidden="true">👎</b>Random mode</span></div><p class="source-note">Direction commands select presets. Random mode chooses among those positions; steering and ball release are not synchronized. This clip documents one version; later revisions appear below.</p></div>
-<div class="prototype-status"><div><h3>Works-like</h3><span class="tag">BUILT + TRIED BY USERS</span><p>External rotation, relay control and laptop-based gesture recognition demonstrated together.</p></div><div><h3>Looks-like / industrial design</h3><span class="tag neutral">NOT YET COMPLETED</span><p>Photos show the exposed functional build. CAD explores structure; a separate appearance prototype remains future work.</p></div></div></section>
+</section>
 
 <section class="section feedback-section" id="feedback"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">USER FEEDBACK + ITERATION</p><h2>What changed<br>when people tried it.</h2></div><p>Three returning needfinding participants used the prototype. It evolved between sessions, so these are formative observations rather than a controlled comparison.</p></div><div class="iteration-list"><article><div class="iteration-index">CAMERA</div><div><span class="micro-label">OBSERVED</span><p>The hopper-mounted camera rotated out of framing.</p></div><div class="change-mark" aria-hidden="true">↳</div><div><span class="micro-label">CHANGED</span><h3>Move it to the stationary lower plate.</h3><p>Separates camera framing from launcher rotation.</p></div></article><article><div class="iteration-index">AIMING</div><div><span class="micro-label">OBSERVED</span><p>30° felt narrow; 60° caused off-table deliveries.</p></div><div class="change-mark" aria-hidden="true">↳</div><div><span class="micro-label">CHANGED</span><h3>Retain a 40° commanded sweep.</h3><p>Approximately ±20° presets for the tested setup; landing coverage is unmeasured.</p></div></article><article><div class="iteration-index">EXPOSURE</div><div><span class="micro-label">OBSERVED</span><p>Outdoor light washed out the hand.</p></div><div class="change-mark" aria-hidden="true">↳</div><div><span class="micro-label">CHANGED</span><h3>Add manual exposure adjustment.</h3><p>Helped in later sessions. Automatic adaptation remains a proposal.</p></div></article><article><div class="iteration-index">RESPONSE</div><div><span class="micro-label">OBSERVED</span><p>A 1-second gesture hold interrupted movement.</p></div><div class="change-mark" aria-hidden="true">↳</div><div><span class="micro-label">CHANGED</span><h3>Confirm after 0.5 seconds.</h3><p>Felt smoother for the third participant; no noticeable unintended commands in that session.</p></div></article></div><div class="feedback-bottom"><strong>Still unresolved</strong><p>Finer aiming, intuitive gestures, background interference, height-dependent framing and release timing in random mode.</p></div><p class="source-note">Source: Prototype User Feedback. The confirmation window is not measured end-to-end response or stop latency. Error rates were not measured.</p></div></section>
 
-<section class="section wrap" id="next"><div class="section-heading"><div><p class="eyebrow">BETA PROTOTYPE + FUTURE WORK</p><h2>Make the next version<br>compact—and measurable.</h2></div><p>Keep the stationary camera, package electronics and validate the whole practice loop before adding more controls.</p></div><div class="beta-grid"><figure><img src="assets/beta-cad.webp" alt="Three-roller turntable CAD concept with assembled and exploded views" loading="lazy"><figcaption>Structural CAD concept · Three rollers support the rotating upper plate</figcaption></figure><div class="beta-copy"><span class="tag neutral">PLANNED BETA · NOT A VALIDATED ASSEMBLY</span><h3>A clearer path<br>from bench to table.</h3><ul class="clean-list"><li><strong>Integrate</strong><span>Evaluate onboard computing, protected wiring and a compact enclosure.</span></li><li><strong>Fit</strong><span>Check bearing dimensions, servo interface, support height and roller contact.</span></li><li><strong>Validate</strong><span>Measure torque, load stability, setup time and real landing positions.</span></li></ul><a class="text-link" href="assets/beta-turntable.step" download>Download structural CAD (.STEP)</a><p class="source-note">CAD excludes the launcher, camera, battery and controller. Geometric checks do not establish mechanical performance.</p></div></div><div class="roadmap"><article><span class="micro-label">NEXT · RECOGNITION</span><h3>Test the conditions.</h3><p>Log missed and unintended commands across light, background, distance and user height. Evaluate automatic exposure.</p></article><article><span class="micro-label">NEXT · CONTROL</span><h3>Compare interactions.</h3><p>Compare gesture + base with IR + base. Test configurable presets versus angular increments.</p></article><article><span class="micro-label">NEXT · COORDINATION</span><h3>Time the physical system.</h3><p>Measure steering, settling and launch cycles; coordinate release opportunities with each direction.</p></article><article><span class="micro-label">LATER · DRILL RANGE</span><h3>Expand with evidence.</h3><p>Investigate non-destructive access for cadence and depth control. Revisit recovery, cost and portability.</p></article></div>
-<details class="disclosure course-coverage"><summary>Course portfolio coverage and evidence</summary><div class="details-body"><div class="coverage-grid"><a href="#top">Mission statement</a><a href="#research">CNA, observations + survey</a><a href="#traceability">Need sources</a><a href="#research">Persona</a><a href="#system">Before / after black box + functional models</a><a href="hoq.html">Full HoQ · 26 CNs / 33 ERs</a><a href="#concepts">Idea generation + concept selection</a><a href="#prototype">Preliminary + final works-like prototypes</a><a href="#feedback">User feedback + revisions</a><a href="#next">Beta CAD + future work</a></div><p><strong>Outstanding course item:</strong> a separate looks-like industrial design prototype has not been completed. The functional build and structural CAD are shown with their actual status.</p><p class="source-note">Curated from “Final portfolio.” Original reports and individual survey records are not reproduced. The HoQ explorer retains all relationships, roof tradeoffs, targets, benchmark provenance and need sources.</p></div></details></section>
-<section class="closing"><div class="wrap"><p class="eyebrow">DESIGN TAKEAWAY</p><p>A useful prototype makes the next<br><em>question easier to test.</em></p><span>For iPONG, can remote control and aiming remain simple and dependable during real practice?</span></div></section>
-</main><footer class="wrap"><a class="wordmark" href="#top">ZG<span>ZIYUAN GUO</span></a><span>iPONG Play redesign · UT Austin · Fall 2026</span><a href="hoq.html">Full HoQ</a></footer><noscript><div class="noscript">Interactive charts and system comparisons require JavaScript. <a href="assets/hoq-relationships.csv">Download HoQ relationships as CSV.</a></div></noscript>
+<section class="section wrap" id="next">
+  <div class="section-heading">
+    <div><p class="eyebrow">Beta prototype</p><h2>Three-roller turntable</h2></div>
+    <p>Three bearing rollers carry the top plate while a centrally mounted servo turns it. The next build will keep the camera stationary and package the electronics.</p>
+  </div>
+  <figure class="cad-preview">
+    <img src="assets/beta-turntable-preview.webp" width="1229" height="544" alt="Assembled CAD view with a transparent upper plate on the left. Exploded view showing the upper plate, roller assemblies, servo, and base on the right." loading="lazy" decoding="async">
+    <figcaption>
+      <span><strong>Assembled view</strong> <span>Transparent plate reveals the rollers.</span></span>
+      <span><strong>Exploded view</strong> <span>Upper plate, rollers, servo, and base.</span></span>
+    </figcaption>
+  </figure>
+  <div class="cad-file">
+    <div><h3>Structural CAD concept</h3><p>Ø210 mm plates · Three supports 120° apart · ±3 mm axle height adjustment</p></div>
+    <div class="cad-actions">
+      <a class="button primary" href="assets/beta-turntable.step" download>Download STEP file</a>
+      <a class="text-link" href="assets/beta-turntable-preview.webp">Open full-size CAD preview</a>
+    </div>
+  </div>
+  <p class="source-note">The model covers the turntable. Check bearing fit, servo clearance, roller contact, torque, and load stability before assembling the beta.</p>
+
+  <h3 class="roadmap-title">Future work</h3>
+  <div class="roadmap">
+    <article><h4>Package the hardware</h4><p>Evaluate onboard computing, protected wiring, and a compact enclosure. Measure setup time and portability.</p></article>
+    <article><h4>Test recognition</h4><p>Log missed and unintended commands across light, background, distance, and user height. Evaluate automatic exposure.</p></article>
+    <article><h4>Compare controls</h4><p>Compare gestures and an IR remote on the same base. Test configurable presets and angular increments.</p></article>
+    <article><h4>Coordinate ball delivery</h4><p>Measure steering, settling, and actual landing positions. Synchronize ball release and investigate cadence and depth control.</p></article>
+  </div>
+</section>
+  </div>
+</div>
+</main>
+<footer class="wrap project-footer"><a class="project-brand" href="#top">Ziyuan Guo</a><span>iPONG Play redesign · UT Austin · Fall 2026</span><a href="#top">Back to top</a></footer>
+<noscript><div class="noscript">Interactive charts and system comparisons require JavaScript. <a href="assets/hoq-relationships.csv">Download HoQ relationships as CSV.</a></div></noscript>
 </body></html>
